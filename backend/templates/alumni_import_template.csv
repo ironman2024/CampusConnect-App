@@ -1,0 +1,4 @@
+name,email,department,graduationYear,degree,currentCompany,currentPosition,industry,location,linkedinProfile,phone
+John Doe,john.doe@example.com,Computer Science,2020,Bachelor of Science,Tech Corp,Software Engineer,Technology,New York,linkedin.com/in/johndoe,+1234567890
+Jane Smith,jane.smith@example.com,Business Administration,2019,Master of Business Administration,Finance Inc,Financial Analyst,Finance,California,linkedin.com/in/janesmith,+0987654321
+Mike Johnson,mike.johnson@example.com,Mechanical Engineering,2021,Bachelor of Engineering,Auto Motors,Design Engineer,Automotive,Michigan,linkedin.com/in/mikejohnson,+1122334455
